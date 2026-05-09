@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "free-tool",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["-e", "require('http').get('http://localhost:3456',()=>{});setInterval(()=>{},9999999)"],
+      "port": 3456
+    }
+  ]
+}

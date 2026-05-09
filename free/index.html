@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interview Question Generator — The Report Editorial</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ─── Header ──────────────────────────────────────────────────────────── -->
+  <header class="site-header">
+    <div class="site-logo">The Report <span>Editorial</span></div>
+    <span class="header-tag">Interview Tool</span>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <!-- STAGE 1 — Research                                                      -->
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <main class="page" id="stage-1">
+
+    <div class="stage-header">
+      <div class="stage-pill">
+        <span class="stage-num">1</span>
+        Stage 1
+      </div>
+      <h1>Research &amp; Brief</h1>
+      <p>Complete the research template for your interviewee. Prefer sources from the last 16 months. Use exact figures, dates, and source-verified facts — the first sentence of each entry becomes the question lead-in.</p>
+    </div>
+
+    <!-- Interviewee Details -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Interviewee Details</h2>
+      </div>
+      <div class="card-body">
+        <div class="form-grid">
+
+          <div class="field span2">
+            <label for="f-type">Interviewee Type <span class="req">*</span></label>
+            <select id="f-type">
+              <option value="" disabled selected>Select a type…</option>
+              <option value="company">Company Executive</option>
+              <option value="minister">Government Minister</option>
+              <option value="president">President / Prime Minister / Ambassador</option>
+              <option value="trade">Trade Organization Leader</option>
+              <option value="port">Port Authority</option>
+              <option value="sez">Special Economic Zone (SEZ)</option>
+              <option value="tourism">Tourism Minister</option>
+              <option value="city">City / State Leader</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="f-name">Interviewee Name <span class="req">*</span></label>
+            <input type="text" id="f-name" placeholder="e.g. Maria Santos" />
+          </div>
+
+          <div class="field">
+            <label for="f-title">Title / Position <span class="req">*</span></label>
+            <input type="text" id="f-title" placeholder="e.g. Chief Executive Officer" />
+          </div>
+
+          <div class="field">
+            <label for="f-org">Company / Organization / Ministry <span class="req">*</span></label>
+            <input type="text" id="f-org" placeholder="e.g. National Development Bank" />
+          </div>
+
+          <div class="field">
+            <label for="f-country">Country in Focus <span class="req">*</span></label>
+            <input type="text" id="f-country" placeholder="e.g. Brazil" />
+          </div>
+
+          <div class="field">
+            <label for="f-pub">Publication <span class="req">*</span></label>
+            <input type="text" id="f-pub" placeholder="e.g. Financial Times" />
+          </div>
+
+          <div class="field">
+            <label for="f-media">Media Partner Country <span class="req">*</span></label>
+            <input type="text" id="f-media" placeholder="e.g. United Kingdom" />
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Writing Rules Reference (shown after type selected) -->
+    <details class="rules-card" id="rules-card" hidden>
+      <summary class="rules-summary">
+        <span class="rules-icon">✦</span>
+        Writing Rules Quick Reference
+        <span class="rules-toggle-hint">click to expand</span>
+      </summary>
+      <div class="rules-body">
+
+        <div class="rules-col">
+          <div class="rule-block">
+            <div class="rule-title">Every question = exactly 2 sentences</div>
+            <div class="rule-text"><strong>S1</strong> — fact-based lead-in: specific dates, exact figures, direct quotes verbatim in quotation marks.<br><strong>S2</strong> — direct question from the suggested focus. Never use "could you" or "can you".</div>
+          </div>
+          <div class="rule-block">
+            <div class="rule-title">Assertive S1 constructions</div>
+            <div class="rule-text">Use active, second-person phrasing:<br>
+              <span class="rule-eg">"You were appointed..."</span>
+              <span class="rule-eg">"You led..."</span>
+              <span class="rule-eg">"You oversaw..."</span>
+              <span class="rule-eg">"Your company reported..."</span>
+              <span class="rule-eg">"Your ministry launched..."</span>
+            </div>
+          </div>
+          <div class="rule-block rule-highlight">
+            <div class="rule-title">Q2 — always operational</div>
+            <div class="rule-text">S1 must start with <strong>"Your company / Your organization / Your ministry..."</strong> and describe what it does in factual terms: sector, services, reach, positioning.</div>
+          </div>
+          <div class="rule-block rule-highlight">
+            <div class="rule-title">Q3 — sector + round numbers</div>
+            <div class="rule-text">S1 must start with <strong>"You hold..." or "You command..."</strong> Always name the sector explicitly. Round off all figures (20 percent, not 19.7 percent).</div>
+          </div>
+        </div>
+
+        <div class="rules-col">
+          <div class="rule-block">
+            <div class="rule-title">Q4 — round off numbers</div>
+            <div class="rule-text">Round all figures in Q4 as well. Never use decimal precision in lead-ins unless a quote.</div>
+          </div>
+          <div class="rule-block rule-highlight">
+            <div class="rule-title">Q10 — leadership (auto-built)</div>
+            <div class="rule-text">Never mention the current role or title. List previous roles as: <strong>Company — Role</strong> (no years, earliest first). The app builds S1 automatically from this list.</div>
+          </div>
+          <div class="rule-block">
+            <div class="rule-title">Dates — always specific</div>
+            <div class="rule-text">Never write "recently", "previously", or "several years ago". Use exact month and year: <span class="rule-eg">"in March 2024"</span></div>
+          </div>
+          <div class="rule-block">
+            <div class="rule-title">Abbreviations — expand unless global</div>
+            <div class="rule-text">Write <em>gross domestic product</em>, <em>foreign direct investment</em>, <em>special economic zone</em> on first use. Exceptions: USD, IMF, WTO, UN.</div>
+          </div>
+          <div class="rule-block">
+            <div class="rule-title">Direct quotes — verbatim</div>
+            <div class="rule-text">If the research includes a quote, paste it exactly in quotation marks. Do not paraphrase.</div>
+          </div>
+        </div>
+
+      </div>
+    </details>
+
+    <!-- Research Template (shown after type selected) -->
+    <div class="card" id="research-section" hidden>
+      <div class="card-header">
+        <h2>Research Template</h2>
+      </div>
+      <div class="card-body">
+        <p class="section-note">
+          Complete each topic with sourced, factual information. Prefer data from the last 16 months.
+          The <strong>→ S1</strong> hint in each topic shows the expected sentence starter. Write the most important fact first.
+        </p>
+        <div id="research-topics"></div>
+      </div>
+    </div>
+
+    <!-- Stage 1 actions -->
+    <div id="stage1-actions" hidden>
+      <div class="action-row">
+        <button class="btn btn-primary btn-action" id="btn-research">
+          <span id="research-label">Generate Research</span>
+          <span id="research-spinner" class="spinner hidden"></span>
+        </button>
+        <button class="btn btn-primary btn-action" id="btn-generate" disabled>
+          <span id="generate-label">Generate Questions →</span>
+          <span id="generate-spinner" class="spinner hidden"></span>
+        </button>
+      </div>
+      <p class="action-hint" id="action-hint">Click <strong>Generate Research</strong> — Claude will research the interviewee and fill in the template automatically.</p>
+      <div id="stage1-error" class="error hidden"></div>
+    </div>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <!-- STAGE 2 — Questions                                                     -->
+  <!-- ═══════════════════════════════════════════════════════════════════════ -->
+  <main class="page" id="stage-2" hidden>
+
+    <div class="stage-header">
+      <div class="stage-pill stage-2">
+        <span class="stage-num">2</span>
+        Stage 2
+      </div>
+      <h1>Interview Questions</h1>
+      <p>Questions are pre-populated from your research. Edit any question directly. Select the 8 you want to keep, then copy or download.</p>
+    </div>
+
+    <p class="stage2-meta" id="stage2-meta"></p>
+
+    <div id="questions-container"></div>
+
+    <div class="stage2-actions">
+      <button class="btn btn-primary" id="btn-copy">Copy Selected</button>
+      <button class="btn btn-secondary" id="btn-download">Download .txt</button>
+      <button class="btn btn-ghost" id="btn-back">← Edit Research</button>
+      <span class="count-badge" id="selected-count"></span>
+    </div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

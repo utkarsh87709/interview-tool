@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(pip3 install *)",
+      "Bash(python3 -c ' *)",
+      "Bash(node --input-type=module)",
+      "Bash(node -e ' *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('/Users/surbhimhaski/Desktop/interview-tool/free/server.py'\\).read\\(\\)\\); print\\('server.py: OK'\\)\")",
+      "Bash(lsof -ti:3456)",
+      "Bash(xargs kill *)",
+      "Bash(python3 /Users/surbhimhaski/Desktop/interview-tool/free/server.py --help)",
+      "Bash(lsof -ti:5001)",
+      "Bash(PORT=3456 /usr/bin/python3 /Users/surbhimhaski/Desktop/interview-tool/free/server.py)",
+      "Bash(curl -s http://localhost:3456/)"
+    ]
+  }
+}

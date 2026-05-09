@@ -1,0 +1,6 @@
+{
+  "functions": {
+    "api/research.js": { "runtime": "edge" },
+    "api/questions.js": { "runtime": "edge" }
+  }
+}
